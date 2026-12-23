@@ -2,7 +2,7 @@
 
 
 def greetings(name="noble stranger"):
-    if isinstance(name, str):
+    if isinstance(name, int):
         print(f"Hello, {name}.")
     else:
         print("Error! It was not a name.")

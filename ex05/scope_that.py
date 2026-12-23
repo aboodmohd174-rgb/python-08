@@ -2,11 +2,10 @@
 
 
 def add_one(number):
-    number += 1
-
+    return number + 1
 
 x = 5
 print(x)
-add_one(x)
-print(x)
+x = add_one(x)
+print(x)   
 
